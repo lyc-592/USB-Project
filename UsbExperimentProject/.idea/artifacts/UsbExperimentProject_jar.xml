@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="UsbExperimentProject:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/UsbExperimentProject_jar</output-path>
+    <root id="archive" name="UsbExperimentProject.jar">
+      <element id="module-output" name="UsbExperimentProject" />
+    </root>
+  </artifact>
+</component>
